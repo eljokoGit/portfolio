@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent OS | Bruno Lesgourgues</title>
+<meta name="description" content="A home-made web interface for the Claude sessions of the agents' VM and of my PCs: conversations readable on every device, scheduled tasks with what Claude did, the changes of each session, and one place for the decisions that wait for me. Built in November 2026 with Claude Code.">
+<link rel="alternate" hreflang="en" href="https://eljokogit.github.io/portfolio/projects/agent-os/">
+<link rel="alternate" hreflang="fr" href="https://eljokogit.github.io/portfolio/fr/projets/agent-os/">
+<link rel="alternate" hreflang="es" href="https://eljokogit.github.io/portfolio/es/proyectos/agent-os/">
+<link rel="alternate" hreflang="x-default" href="https://eljokogit.github.io/portfolio/projects/agent-os/">
+<meta property="og:title" content="Agent OS | Bruno Lesgourgues">
+<meta property="og:description" content="A home-made web interface for the Claude sessions of the agents' VM and of my PCs: conversations readable on every device, scheduled tasks with what Claude did, the changes of each session, and one place for the decisions that wait for me. Built in November 2026 with Claude Code.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bruno Lesgourgues">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://eljokogit.github.io/portfolio/projects/agent-os/">
+<meta property="og:image" content="https://eljokogit.github.io/portfolio/assets/img/agent-os/accueil.webp">
+<meta property="og:image:width" content="1800">
+<meta property="og:image:height" content="1125">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://eljokogit.github.io/portfolio/assets/img/agent-os/accueil.webp">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<link rel="preload" href="/portfolio/assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/portfolio/assets/css/styles.css?v=e47603aad9">
+<link rel="icon" href="/portfolio/assets/img/favicon.svg" type="image/svg+xml">
+<script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-site-theme","dark")}catch(e){}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="container nav__inner">
+    <a class="nav__brand" href="/portfolio/">Bruno Lesgourgues</a>
+    <ul class="nav__links"><li><a href="/portfolio/projects/" aria-current="page">Projects</a></li><li><a href="/portfolio/#method">Method</a></li><li><a href="/portfolio/#tools">Tools</a></li><li><a href="/portfolio/#contact">About</a></li></ul>
+    <div class="nav__tools">
+      <nav class="langs" aria-label="Language"><span class="lang is-current" aria-current="true">EN</span><a class="lang" href="/portfolio/fr/projets/agent-os/" hreflang="fr" lang="fr">FR</a><a class="lang" href="/portfolio/es/proyectos/agent-os/" hreflang="es" lang="es">ES</a></nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme">
+        <svg class="icon icon-sun" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M122,40V16a6,6,0,0,1,12,0V40a6,6,0,0,1-12,0Zm68,88a62,62,0,1,1-62-62A62.07,62.07,0,0,1,190,128Zm-12,0a50,50,0,1,0-50,50A50.06,50.06,0,0,0,178,128ZM59.76,68.24a6,6,0,1,0,8.48-8.48l-16-16a6,6,0,0,0-8.48,8.48Zm0,119.52-16,16a6,6,0,1,0,8.48,8.48l16-16a6,6,0,1,0-8.48-8.48ZM192,70a6,6,0,0,0,4.24-1.76l16-16a6,6,0,0,0-8.48-8.48l-16,16A6,6,0,0,0,192,70Zm4.24,117.76a6,6,0,0,0-8.48,8.48l16,16a6,6,0,0,0,8.48-8.48ZM46,128a6,6,0,0,0-6-6H16a6,6,0,0,0,0,12H40A6,6,0,0,0,46,128Zm82,82a6,6,0,0,0-6,6v24a6,6,0,0,0,12,0V216A6,6,0,0,0,128,210Zm112-88H216a6,6,0,0,0,0,12h24a6,6,0,0,0,0-12Z"/></svg><svg class="icon icon-moon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M232.13,143.64a6,6,0,0,0-6-1.49A90.07,90.07,0,0,1,113.86,29.85a6,6,0,0,0-7.49-7.48A102.88,102.88,0,0,0,54.48,58.68,102,102,0,0,0,197.32,201.52a102.88,102.88,0,0,0,36.31-51.89A6,6,0,0,0,232.13,143.64Zm-42,48.29a90,90,0,0,1-126-126A90.9,90.9,0,0,1,99.65,37.66,102.06,102.06,0,0,0,218.34,156.35,90.9,90.9,0,0,1,190.1,191.93Z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<article class="project">
+  <header class="intro intro--project">
+    <div class="container">
+      <a class="back" href="/portfolio/#projects"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,128a6,6,0,0,1-6,6H54.49l61.75,61.76a6,6,0,1,1-8.48,8.48l-72-72a6,6,0,0,1,0-8.48l72-72a6,6,0,0,1,8.48,8.48L54.49,122H216A6,6,0,0,1,222,128Z"/></svg>All projects</a>
+      <span class="avatar avatar--icon" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M104,42H56A14,14,0,0,0,42,56v48a14,14,0,0,0,14,14h48a14,14,0,0,0,14-14V56A14,14,0,0,0,104,42Zm2,62a2,2,0,0,1-2,2H56a2,2,0,0,1-2-2V56a2,2,0,0,1,2-2h48a2,2,0,0,1,2,2Zm94-62H152a14,14,0,0,0-14,14v48a14,14,0,0,0,14,14h48a14,14,0,0,0,14-14V56A14,14,0,0,0,200,42Zm2,62a2,2,0,0,1-2,2H152a2,2,0,0,1-2-2V56a2,2,0,0,1,2-2h48a2,2,0,0,1,2,2Zm-98,34H56a14,14,0,0,0-14,14v48a14,14,0,0,0,14,14h48a14,14,0,0,0,14-14V152A14,14,0,0,0,104,138Zm2,62a2,2,0,0,1-2,2H56a2,2,0,0,1-2-2V152a2,2,0,0,1,2-2h48a2,2,0,0,1,2,2Zm94-62H152a14,14,0,0,0-14,14v48a14,14,0,0,0,14,14h48a14,14,0,0,0,14-14V152A14,14,0,0,0,200,138Zm2,62a2,2,0,0,1-2,2H152a2,2,0,0,1-2-2V152a2,2,0,0,1,2-2h48a2,2,0,0,1,2,2Z"/></svg></span>
+      <h1 class="intro__title">Agent OS</h1>
+      <p class="intro__lead">A home-made web interface for the Claude sessions of the agents' VM and of my PCs: conversations readable on every device, scheduled tasks with what Claude did, the changes of each session, and one place for the decisions that wait for me. Built in November 2026 with Claude Code.</p>
+      <div class="phead__row">
+        <dl class="meta">
+          <div><dt>Category</dt><dd>Agent systems</dd></div>
+          <div><dt>Period</dt><dd>November 2026</dd></div>
+          <div><dt>Status</dt><dd>In service on the agents' VM, used from my phone and my PCs</dd></div>
+        </dl>
+        
+      </div>
+      <p class="phead__stack"><span>Technologies</span>Node.js, SQLite, tmux, Claude Code hooks, Server-Sent Events, Python, systemd, Hermes</p>
+    </div>
+  </header>
+
+  <div class="container">
+    <figure class="pcover"><button class="frame frame--panel" type="button" data-zoom="/portfolio/assets/img/agent-os/accueil.webp" aria-label="Enlarge image"><img src="/portfolio/assets/img/agent-os/accueil.webp" alt="The home screen: what waits for a decision, the sessions at work and a box to launch a new one, fictitious data" width="1800" height="1125" fetchpriority="high" decoding="async" sizes="(min-width: 1200px) 1100px, 100vw"></button></figure>
+  </div>
+
+  <div class="container pbody">
+    <section class="psec psec--intro">
+      <h2 class="psec__title">The project</h2>
+      <div class="prose prose--lead"><p>My Claude sessions were spread across the agents' VM, my desktop PC and my laptop, with no single place to follow them. The Agent OS gathers them in one web page: every conversation can be read and answered from the phone, with the model, effort and mode of each session and what it is allowed to touch.</p><p>A session opened from the OS is a real interactive Claude Code session, in tmux, whose hooks report each question and each permission request. On the PCs, a small relay calls the OS every 3 seconds, never the other way round.</p><p>The agent control tower became one of its screens: its page tells that part.</p></div>
+    </section>
+
+    <section class="psec">
+      <h2 class="psec__title">What I did with AI</h2>
+      <ul class="points"><li class="point" data-reveal style="--i:0">
+  <span class="point__icon"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M126,128a6,6,0,0,1-2.25,4.69l-40,32a6,6,0,0,1-7.5-9.38L110.4,128,76.25,100.69a6,6,0,1,1,7.5-9.38l40,32A6,6,0,0,1,126,128Zm50,26H136a6,6,0,0,0,0,12h40a6,6,0,0,0,0-12Zm54-98V200a14,14,0,0,1-14,14H40a14,14,0,0,1-14-14V56A14,14,0,0,1,40,42H216A14,14,0,0,1,230,56Zm-12,0a2,2,0,0,0-2-2H40a2,2,0,0,0-2,2V200a2,2,0,0,0,2,2H216a2,2,0,0,0,2-2Z"/></svg></span>
+  <div><h3>Real sessions, driven from a page</h3><p>No headless calls: each session is interactive Claude Code in tmux. A permission held by a hook is answered from the OS, and a plan to validate is read on screen and answered on the session's own menu.</p></div>
+</li><li class="point" data-reveal style="--i:1">
+  <span class="point__icon"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M112,154a6,6,0,0,0-6,6v33.52L64.93,152.44A9.93,9.93,0,0,1,62,145.37v-52a30,30,0,1,0-12,0v52a21.88,21.88,0,0,0,6.44,15.56L97.52,202H64a6,6,0,0,0,0,12h48a6,6,0,0,0,6-6V160A6,6,0,0,0,112,154ZM38,64A18,18,0,1,1,56,82,18,18,0,0,1,38,64Zm168,98.6v-52a21.88,21.88,0,0,0-6.44-15.56L158.48,54H192a6,6,0,0,0,0-12H144a6,6,0,0,0-6,6V96a6,6,0,0,0,12,0V62.48l41.07,41.08a9.93,9.93,0,0,1,2.93,7.07v52a30,30,0,1,0,12,0ZM200,210a18,18,0,1,1,18-18A18,18,0,0,1,200,210Z"/></svg></span>
+  <div><h3>Every change in view</h3><p>Next to the conversation, a card lists the files this session wrote, taken from its own tool calls, with lines added and removed. A click shows the diff, and only files that git declares changed can be opened.</p></div>
+</li><li class="point" data-reveal style="--i:0">
+  <span class="point__icon"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,128a6,6,0,0,1-6,6H128a6,6,0,0,1,0-12h88A6,6,0,0,1,222,128ZM128,70h88a6,6,0,0,0,0-12H128a6,6,0,0,0,0,12Zm88,116H128a6,6,0,0,0,0,12h88a6,6,0,0,0,0-12ZM83.76,43.76,56,71.51,44.24,59.76a6,6,0,0,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Zm0,64L56,135.51,44.24,123.76a6,6,0,1,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Zm0,64L56,199.51,44.24,187.76a6,6,0,0,0-8.48,8.48l16,16a6,6,0,0,0,8.48,0l32-32a6,6,0,0,0-8.48-8.48Z"/></svg></span>
+  <div><h3>What Claude did, run by run</h3><p>Each scheduled task of Hermes shows its recent runs. When a run opened a Claude session, the OS finds it (started within 10 minutes) and shows its conclusion, with a link to the whole conversation.</p></div>
+</li><li class="point" data-reveal style="--i:1">
+  <span class="point__icon"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,34H48A14,14,0,0,0,34,48V208a14,14,0,0,0,14,14H208a14,14,0,0,0,14-14V48A14,14,0,0,0,208,34ZM48,46H208a2,2,0,0,1,2,2V154H179.31a13.94,13.94,0,0,0-9.9,4.1L150.1,177.41a2,2,0,0,1-1.41.59H107.31a2,2,0,0,1-1.41-.58L86.59,158.1a13.94,13.94,0,0,0-9.9-4.1H46V48A2,2,0,0,1,48,46ZM208,210H48a2,2,0,0,1-2-2V166H76.69a2,2,0,0,1,1.41.58L97.41,185.9a13.94,13.94,0,0,0,9.9,4.1h41.38a13.94,13.94,0,0,0,9.9-4.1l19.31-19.31a2,2,0,0,1,1.41-.59H210v42A2,2,0,0,1,208,210Z"/></svg></span>
+  <div><h3>One inbox for decisions</h3><p>Agents report errors and blockages to a Problem Solver, which fixes what AI can fix and leaves me a card for the rest: context, its advice set apart, possible answers. My answer goes back to the session that asked, reopened if it was closed.</p></div>
+</li><li class="point" data-reveal style="--i:0">
+  <span class="point__icon"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M208,42H48A14,14,0,0,0,34,56v56c0,51.94,25.12,83.4,46.2,100.64,22.73,18.6,45.27,24.89,46.22,25.15a6,6,0,0,0,3.16,0c.95-.26,23.49-6.55,46.22-25.15C196.88,195.4,222,163.94,222,112V56A14,14,0,0,0,208,42Zm2,70c0,37.76-13.94,68.39-41.44,91.06A131.17,131.17,0,0,1,128,225.72a130.94,130.94,0,0,1-40.56-22.66C59.94,180.39,46,149.76,46,112V56a2,2,0,0,1,2-2H208a2,2,0,0,1,2,2ZM172.24,99.76a6,6,0,0,1,0,8.48l-56,56a6,6,0,0,1-8.48,0l-24-24a6,6,0,0,1,8.48-8.48L112,151.51l51.76-51.75A6,6,0,0,1,172.24,99.76Z"/></svg></span>
+  <div><h3>Reviewed, then audited</h3><p>A code review first produced proposals only, without touching anything. An audit of security, robustness and performance followed: Claude fixed the points alone, and the choices that were mine to make were kept aside for me.</p></div>
+</li></ul>
+    </section>
+
+    <section class="psec"><h2 class="psec__title">From a blockage to the work resuming</h2><div class="flow"><ol class="flow__steps" style="--n:5"><li class="flow__step flow__step--ai" data-reveal style="--i:0">
+  <strong>An agent is stuck</strong>
+  <span>Error, refusal, question</span>
+</li><li class="flow__step flow__step--ai" data-reveal style="--i:1">
+  <strong>The Problem Solver sorts</strong>
+  <span>Fixes what AI can fix</span>
+</li><li class="flow__step flow__step--code" data-reveal style="--i:2">
+  <strong>A card appears</strong>
+  <span>Context, advice, answers</span>
+</li><li class="flow__step flow__step--human" data-reveal style="--i:3">
+  <strong>I decide</strong>
+  <span>From any device</span>
+</li><li class="flow__step flow__step--ai" data-reveal style="--i:4">
+  <strong>The session resumes</strong>
+  <span>With my answer</span>
+</li></ol><p class="flow__legend"><span><i class="flow__dot flow__dot--ai"></i>Handled by AI</span><span><i class="flow__dot flow__dot--code"></i>Deterministic code</span><span><i class="flow__dot flow__dot--human"></i>Human decision</span></p></div></section>
+    
+    <section class="psec"><h2 class="psec__title">What was hard</h2><div class="stories"><article class="story" data-reveal style="--i:0">
+  <h3>A file served in full</h3>
+  <dl>
+    <div><dt>The problem</dt><dd>The audit found that the changes card opened any file named in the request, even files kept out of git, such as the PCs' keys or session tokens.</dd></div>
+    <div><dt>What I did</dt><dd>The card now opens only a file that git declares changed or new, takes names literally, and refuses a link that leads outside the repository. Seven key files are also refused outright to the OS sessions.</dd></div>
+    <div><dt>The result</dt><dd>Fixed the same night, with nine other audit points, all put in service through a delivery script that refuses uncommitted code.</dd></div>
+  </dl>
+</article><article class="story" data-reveal style="--i:1">
+  <h3>113 sessions at once</h3>
+  <dl>
+    <div><dt>The problem</dt><dd>After a restart of the VM, the OS reopened every session it knew: 113 at once, and the VM was saturated.</dd></div>
+    <div><dt>What I did</dt><dd>The choice came to me as a Problem Solver card. Now 12 sessions at most reopen, two at a time, first those that were working or waiting for me, then the most recent.</dd></div>
+    <div><dt>The result</dt><dd>The others stay paused with their conversation, and each one reopens at its first message.</dd></div>
+  </dl>
+</article><article class="story" data-reveal style="--i:0">
+  <h3>Decisions hidden by a tab</h3>
+  <dl>
+    <div><dt>The problem</dt><dd>Server requests were filed under my tools, so they disappeared from the decisions list when the Work or Personal tab was selected.</dd></div>
+    <div><dt>What I did</dt><dd>The decisions screen no longer depends on the tab: every decision shows everywhere, sorted by urgency and deadline.</dd></div>
+    <div><dt>The result</dt><dd>Nothing that waits for me can be filtered out by a display setting.</dd></div>
+  </dl>
+</article></div></section>
+    <section class="psec"><h2 class="psec__title">By the numbers</h2>
+<dl class="figures"><div><dt>dependencies: Node built-ins only</dt><dd>0</dd></div><div><dt>MB of memory for the OS, before and after the audit</dt><dd>415 → 175</dd></div><div><dt>KB for the state sent to the screen, once compressed</dt><dd>98 → 17</dd></div><div><dt>sessions reopened at most after a restart</dt><dd>113 → 12</dd></div></dl>
+</section>
+    <section class="psec"><h2 class="psec__title">Screenshots</h2><div class="gallery"><figure class="fig" data-reveal><button class="frame frame--panel" type="button" data-zoom="/portfolio/assets/img/agent-os/accueil.webp" aria-label="Enlarge image"><img src="/portfolio/assets/img/agent-os/accueil.webp" alt="The home screen of the Agent OS" width="1800" height="1125" loading="lazy" decoding="async" sizes="100vw"></button><figcaption>Home: the decisions that wait for me, the sessions at work, and a box to launch a session on the VM, a PC or the server. Data is fictitious.</figcaption></figure><figure class="fig" data-reveal><button class="frame frame--panel" type="button" data-zoom="/portfolio/assets/img/agent-os/session.webp" aria-label="Enlarge image"><img src="/portfolio/assets/img/agent-os/session.webp" alt="A session and its changes" width="1800" height="1125" loading="lazy" decoding="async" sizes="100vw"></button><figcaption>A session: Claude reports what it checked, and on the right, the files this session changed and what it can touch.</figcaption></figure><figure class="fig" data-reveal><button class="frame frame--panel" type="button" data-zoom="/portfolio/assets/img/agent-os/decisions.webp" aria-label="Enlarge image"><img src="/portfolio/assets/img/agent-os/decisions.webp" alt="The decisions screen with a Problem Solver card" width="1800" height="1125" loading="lazy" decoding="async" sizes="100vw"></button><figcaption>Up to me: a Problem Solver card with its context, its advice set apart and the possible answers.</figcaption></figure><figure class="fig" data-reveal><button class="frame frame--panel" type="button" data-zoom="/portfolio/assets/img/agent-os/tache.webp" aria-label="Enlarge image"><img src="/portfolio/assets/img/agent-os/tache.webp" alt="A scheduled task and its runs" width="1800" height="1125" loading="lazy" decoding="async" sizes="100vw"></button><figcaption>A Hermes task: its instruction, its recent runs, and for each one what Claude did.</figcaption></figure></div></section>
+    <section class="psec"><h2 class="psec__title">AI skills shown</h2><ul class="tags"><li>Interactive agent sessions</li><li>Human in charge</li><li>AI code audit</li><li>Visible changes</li><li>Agent observability</li><li>Decision inbox</li></ul></section>
+
+    <nav class="pnav" aria-label="Projects">
+      <a href="/portfolio/projects/control-tower/"><small><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M222,128a6,6,0,0,1-6,6H54.49l61.75,61.76a6,6,0,1,1-8.48,8.48l-72-72a6,6,0,0,1,0-8.48l72-72a6,6,0,0,1,8.48,8.48L54.49,122H216A6,6,0,0,1,222,128Z"/></svg>Previous project</small><span>Agent control tower</span></a>
+      <a href="/portfolio/projects/veille-ia/" class="pnav__next"><small>Next project<svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220.24,132.24l-72,72a6,6,0,0,1-8.48-8.48L201.51,134H40a6,6,0,0,1,0-12H201.51L139.76,60.24a6,6,0,0,1,8.48-8.48l72,72A6,6,0,0,1,220.24,132.24Z"/></svg></small><span>Daily AI watch</span></a>
+    </nav>
+  </div>
+</article>
+</main>
+<footer class="footer">
+  <div class="container footer__inner">
+    <p>Bruno Lesgourgues, 2026</p>
+    <p>Static site written with Claude Code, no framework, no tracker.</p>
+  </div>
+</footer>
+<dialog class="lightbox" data-lightbox aria-label="Enlarge image">
+  <img alt="">
+  <button type="button" aria-label="Close"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M204.24,195.76a6,6,0,1,1-8.48,8.48L128,136.49,60.24,204.24a6,6,0,0,1-8.48-8.48L119.51,128,51.76,60.24a6,6,0,0,1,8.48-8.48L128,119.51l67.76-67.75a6,6,0,0,1,8.48,8.48L136.49,128Z"/></svg></button>
+</dialog>
+<script src="/portfolio/assets/js/main.js?v=e47603aad9" defer></script>
+</body>
+</html>
