@@ -92,6 +92,9 @@
 </li><li class="point" data-reveal style="--i:1">
   <span class="point__icon"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M216,42H40A14,14,0,0,0,26,56V200a14,14,0,0,0,14,14H216a14,14,0,0,0,14-14V56A14,14,0,0,0,216,42ZM40,54H216a2,2,0,0,1,2,2V163.57L188.53,134.1a14,14,0,0,0-19.8,0l-21.42,21.42L101.9,110.1a14,14,0,0,0-19.8,0L38,154.2V56A2,2,0,0,1,40,54ZM38,200V171.17l52.58-52.58a2,2,0,0,1,2.84,0L176.83,202H40A2,2,0,0,1,38,200Zm178,2H193.8l-38-38,21.41-21.42a2,2,0,0,1,2.83,0l38,38V200A2,2,0,0,1,216,202ZM146,100a10,10,0,1,1,10,10A10,10,0,0,1,146,100Z"/></svg></span>
   <div><h3>Chapters and an image, assembled</h3><p>The voice service measures when each topic starts, the agent writes the titles, and a script merges both into chapters. The agent also describes a funny scene mixing the day's topics, and Codex draws it on my ChatGPT plan, with no API key.</p></div>
+</li><li class="point" data-reveal style="--i:0">
+  <span class="point__icon"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220,200.8,158,97.48V38h10a6,6,0,0,0,0-12H88a6,6,0,0,0,0,12H98V97.48L36,200.8A14,14,0,0,0,48,222H208a14,14,0,0,0,12-21.2ZM109.15,102.23a6,6,0,0,0,.85-3.09V38h36V99.14a6,6,0,0,0,.85,3.09l39.65,66.08c-12.41,3.16-30.86,3-55.79-9.66-16.94-8.58-33-12.8-47.83-12.64ZM209.72,209a2,2,0,0,1-1.74,1H48a2,2,0,0,1-1.71-3l29-48.41c14.89-2.08,31.68,1.55,49.94,10.79C144,178.8,159.67,182,172.42,182A67.89,67.89,0,0,0,192.89,179l16.8,28A2,2,0,0,1,209.72,209Z"/></svg></span>
+  <div><h3>From an idea to a measured trial</h3><p>The ideas picked up by the watch no longer stay in a mail. 65 were sorted, and a first batch of 17 free trials was approved. A Hermes task starts them one at a time, each in its own closed sandbox, outside my projects. Each trial states its success criterion beforehand, ends with a report, and I only answer &quot;Adopt?&quot;.</p></div>
 </li></ul>
     </section>
 
@@ -139,6 +142,13 @@
     <div><dt>The problem</dt><dd>An episode sounded wrong in places, and I suspected a fault in the voice service.</dd></div>
     <div><dt>What I did</dt><dd>The agent that runs the server analysed the audio: no fault, but mispronounced words and a long quote read in another tone.</dd></div>
     <div><dt>The result</dt><dd>The lexicon grew, long quotes are now forbidden in the text, and nothing in the service had to change.</dd></div>
+  </dl>
+</article><article class="story" data-reveal style="--i:0">
+  <h3>A safeguard tested before it is installed</h3>
+  <dl>
+    <div><dt>The problem</dt><dd>The watch had spotted two safeguards: a hook that blocks accidental deletions in agent sessions, and a scanner for model files before download. Installing them on faith would have meant trusting a README.</dd></div>
+    <div><dt>What I did</dt><dd>Each one went through a sandboxed trial. The hook faced 6 dangerous and 6 normal commands, plus 17 extra cases. The scanner faced 4 booby-trapped files and 258 real files from 25 repositories. A trial that hit a closed folder failed rather than going around it.</dd></div>
+    <div><dt>The result</dt><dd>6 out of 6 refused and 6 out of 6 allowed; 4 traps out of 4 caught with no false alarm. Both were adopted, and the report also said what the hook does not cover.</dd></div>
   </dl>
 </article></div></section>
     <section class="psec"><h2 class="psec__title">By the numbers</h2>

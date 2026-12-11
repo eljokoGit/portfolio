@@ -92,6 +92,9 @@
 </li><li class="point" data-reveal style="--i:1">
   <span class="point__icon"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M216,42H40A14,14,0,0,0,26,56V200a14,14,0,0,0,14,14H216a14,14,0,0,0,14-14V56A14,14,0,0,0,216,42ZM40,54H216a2,2,0,0,1,2,2V163.57L188.53,134.1a14,14,0,0,0-19.8,0l-21.42,21.42L101.9,110.1a14,14,0,0,0-19.8,0L38,154.2V56A2,2,0,0,1,40,54ZM38,200V171.17l52.58-52.58a2,2,0,0,1,2.84,0L176.83,202H40A2,2,0,0,1,38,200Zm178,2H193.8l-38-38,21.41-21.42a2,2,0,0,1,2.83,0l38,38V200A2,2,0,0,1,216,202ZM146,100a10,10,0,1,1,10,10A10,10,0,0,1,146,100Z"/></svg></span>
   <div><h3>Capítulos y una imagen, ensamblados</h3><p>El servicio de voz mide cuándo empieza cada tema, el agente escribe los títulos y un script une ambos en capítulos. El agente también describe una escena divertida que mezcla los temas del día, y Codex la dibuja con mi suscripción de ChatGPT, sin clave de API.</p></div>
+</li><li class="point" data-reveal style="--i:0">
+  <span class="point__icon"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M220,200.8,158,97.48V38h10a6,6,0,0,0,0-12H88a6,6,0,0,0,0,12H98V97.48L36,200.8A14,14,0,0,0,48,222H208a14,14,0,0,0,12-21.2ZM109.15,102.23a6,6,0,0,0,.85-3.09V38h36V99.14a6,6,0,0,0,.85,3.09l39.65,66.08c-12.41,3.16-30.86,3-55.79-9.66-16.94-8.58-33-12.8-47.83-12.64ZM209.72,209a2,2,0,0,1-1.74,1H48a2,2,0,0,1-1.71-3l29-48.41c14.89-2.08,31.68,1.55,49.94,10.79C144,178.8,159.67,182,172.42,182A67.89,67.89,0,0,0,192.89,179l16.8,28A2,2,0,0,1,209.72,209Z"/></svg></span>
+  <div><h3>De una idea a una prueba medida</h3><p>Las ideas que detecta la vigilancia ya no se quedan en un correo. Se clasificaron 65, y se aprobó un primer lote de 17 pruebas gratuitas. Una tarea de Hermes las lanza una a una, cada una en su propio entorno aislado, fuera de mis proyectos. Cada prueba fija de antemano su criterio de éxito, termina con un informe, y yo solo respondo «¿Adoptar?».</p></div>
 </li></ul>
     </section>
 
@@ -139,6 +142,13 @@
     <div><dt>El problema</dt><dd>Un episodio sonaba mal en algunos momentos, y sospechaba una avería del servicio de voz.</dd></div>
     <div><dt>Lo que hice</dt><dd>El agente que gestiona el servidor analizó el audio: ninguna avería, pero palabras mal pronunciadas y una cita larga leída en otro tono.</dd></div>
     <div><dt>El resultado</dt><dd>El léxico se amplió, las citas largas quedan prohibidas en el texto y no hubo que cambiar nada en el servicio.</dd></div>
+  </dl>
+</article><article class="story" data-reveal style="--i:0">
+  <h3>Una salvaguarda probada antes de instalarla</h3>
+  <dl>
+    <div><dt>El problema</dt><dd>La vigilancia había detectado dos salvaguardas: un hook que bloquea los borrados por error en las sesiones de agentes, y un escáner de archivos de modelos antes de descargarlos. Instalarlos a ciegas habría sido fiarse de un README.</dd></div>
+    <div><dt>Lo que hice</dt><dd>Cada una pasó por una prueba aislada. El hook se enfrentó a 6 comandos peligrosos y 6 normales, más 17 casos adicionales. El escáner se enfrentó a 4 archivos trampa y 258 archivos reales de 25 repositorios. Una prueba que chocó con una carpeta cerrada falló en lugar de rodearla.</dd></div>
+    <div><dt>El resultado</dt><dd>6 rechazos de 6 y 6 aprobados de 6; 4 trampas de 4 detectadas sin falsas alarmas. Las dos se adoptaron, y el informe también decía lo que el hook no cubre.</dd></div>
   </dl>
 </article></div></section>
     <section class="psec"><h2 class="psec__title">En cifras</h2>
