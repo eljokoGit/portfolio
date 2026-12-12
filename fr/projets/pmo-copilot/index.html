@@ -107,26 +107,29 @@
     
     <section class="psec psec--chapter" id="architecture">
   <h2 class="psec__title">Lire le jour, consolider le soir</h2>
-  <div class="flow"><ol class="flow__steps" style="--n:6"><li class="flow__step flow__step--human" data-reveal style="--i:0">
-  <strong>Réunions et documents</strong>
-  <span>Transcriptions, discussions, mails, fichiers</span>
-</li><li class="flow__step flow__step--ai" data-reveal style="--i:1">
-  <strong>Un lecteur par réunion</strong>
-  <span>Chaque point cite ses extraits</span>
+  <div class="flow"><ol class="flow__steps" style="--n:7"><li class="flow__step flow__step--code" data-reveal style="--i:0">
+  <strong>Collecte</strong>
+  <span>Enregistrements récupérés sans IA, mails, documents, mes ajouts</span>
+</li><li class="flow__step flow__step--code" data-reveal style="--i:1">
+  <strong>Du travail ?</strong>
+  <span>Toutes les 15 min le jour, à 22 h le soir</span>
 </li><li class="flow__step flow__step--ai" data-reveal style="--i:2">
+  <strong>Un lecteur par réunion</strong>
+  <span>Opus, chaque point cite ses extraits</span>
+</li><li class="flow__step flow__step--ai" data-reveal style="--i:3">
   <strong>Aiguillage</strong>
   <span>Douze sujets, avec des probabilités</span>
-</li><li class="flow__step flow__step--ai" data-reveal style="--i:3">
+</li><li class="flow__step flow__step--ai" data-reveal style="--i:4">
   <strong>Analystes du soir</strong>
-  <span>Une fiche par sujet</span>
-</li><li class="flow__step flow__step--code" data-reveal style="--i:4">
-  <strong>Programme</strong>
-  <span>Vérifie, applique, n'efface rien</span>
-</li><li class="flow__step flow__step--human" data-reveal style="--i:5">
+  <span>Une fiche par sujet, puis la cohérence</span>
+</li><li class="flow__step flow__step--ai" data-reveal style="--i:5">
+  <strong>Ce qu'il y a à faire</strong>
+  <span>Priorités, gestes, réunions préparées, weekly</span>
+</li><li class="flow__step flow__step--human" data-reveal style="--i:6">
   <strong>Cockpit</strong>
-  <span>Priorités, gestes, préparations</span>
+  <span>Je lis, je tranche, j'ajoute</span>
 </li></ol><p class="flow__legend"><span><i class="flow__dot flow__dot--ai"></i>Confié à l'IA</span><span><i class="flow__dot flow__dot--code"></i>Code déterministe</span><span><i class="flow__dot flow__dot--human"></i>Décision humaine</span></p></div>
-<div class="prose"><p>Le jour, une tâche regarde toutes les quinze minutes si une réunion ou un document est arrivé. Un programme découpe la transcription en extraits, un lecteur Opus en tire les faits, décisions, actions, questions et risques, le petit modèle de décision les aiguille vers leurs sujets, et un agent Sonnet écrit ce que la réunion change à ce qui était déjà préparé. Ce résultat est provisoire : il s'affiche dans le cockpit sous les éléments touchés, et n'est jamais écrit dans les fiches.</p><p>Le soir, un trieur classe les nouveaux documents, puis trois analystes à la fois mettent à jour les fiches. Un coordinateur relève les lignes dépassées ou contredites par un autre sujet, et un second agent décide, appuis cités à l'appui. Viennent ensuite les synthèses, la cohérence entre synthèses, les priorités, les étapes, mes gestes et leurs livrables, et la préparation des réunions des deux jours ouvrés suivants. Un échec ne bloque que l'entrée fautive : deux essais, puis elle est mise de côté et la chaîne continue.</p></div>
+<div class="prose"><p>Les enregistrements des réunions sont récupérés et mis en PDF par un programme, sans IA ; les mails et les documents arrivent de la même façon, et un fichier que j'ajoute depuis le cockpit est pris dans la minute. Le jour, toutes les quinze minutes les jours ouvrés, une tâche sans IA regarde si une réunion est arrivée. Pour chaque nouvelle, dans l'ordre des dates : un programme découpe la transcription en extraits, un lecteur Opus en tire les faits, décisions, actions, questions et risques, les personnes qu'il apprend vont à l'annuaire, et le petit modèle de décision aiguille les points vers leurs sujets.</p><p>Ensuite, un programme liste ce qui reste à venir dans le travail préparé : mes gestes et les réunions déjà préparées. Le petit modèle dit lesquels un point touche ; c'est seulement si l'un est touché qu'un agent Sonnet écrit ce que la réunion change et ce qu'il y a à faire maintenant. Ce résultat est provisoire : il s'affiche dans le cockpit sous les éléments touchés, n'est jamais écrit dans les fiches, et je peux demander depuis le cockpit qu'une préparation soit réécrite avec lui.</p><p>À 22 h, les nouveaux documents passent d'abord : un programme les inventorie, un agent les trie, et seuls les documents de référence dont la date est connue entrent, pour être lus comme des réunions. Puis les analystes, trois à la fois, font chacun un passage sur toutes les réunions du jour de leur sujet. L'annuaire et la liste des jalons et des sigles sont mis à jour. Un coordinateur relève les lignes dépassées ou contredites par une ligne plus récente d'un autre sujet ; l'analyste du sujet traite ces remarques, sous les mêmes garde-fous.</p><p>Viennent ensuite les synthèses Sonnet des fiches qui ont changé, la cohérence entre synthèses, le backlog d'objectifs dont les cinq premiers sont mes priorités, leurs étapes et qui fait quoi, mes gestes et leurs livrables pour les trois premières, le statut de la weekly, et la préparation des réunions des deux jours ouvrés suivants, faite même un soir sans rien de nouveau. Une réunion qui échoue deux fois est mise de côté ; une étape en échec est nommée dans le bilan du soir et refaite le soir suivant, et la chaîne continue.</p></div>
 <ul class="minis"><li data-reveal style="--i:0"><h3>Un programme orchestre, pas un agent</h3><p>L'ordre des étapes, les nouvelles tentatives et les contrôles sont du code ordinaire. Aucun agent ne garde la vue d'ensemble dans son contexte, et les agents ne s'appellent jamais entre eux.</p></li><li data-reveal style="--i:1"><h3>Une tâche se définit par ce qu'on lui donne</h3><p>Un analyste ne reçoit pas toute sa fiche : seulement les lignes proches des nouveaux points, choisies par le petit modèle de décision et par mots communs. Sur un essai, 237 des 238 lignes réellement touchées étaient dans la sélection.</p></li><li data-reveal style="--i:0"><h3>Une seule machine écrit</h3><p>Un fichier désigne la machine qui a le droit d'écrire la base ; les autres refusent. Les écritures sont atomiques, et un verrou abandonne une passe après soixante-dix minutes sans signe de vie.</p></li><li data-reveal style="--i:1"><h3>Rien n'est effacé</h3><p>Une ligne est retirée ou fusionnée, jamais supprimée. Qui a dit quoi et quand est conservé : un changement de rôle s'ajoute avec sa date, il ne remplace jamais.</p></li></ul>
 </section><section class="psec psec--chapter" id="method">
   <h2 class="psec__title">La méthode, pas le modèle</h2>

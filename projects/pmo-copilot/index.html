@@ -107,26 +107,29 @@
     
     <section class="psec psec--chapter" id="architecture">
   <h2 class="psec__title">Read during the day, consolidate in the evening</h2>
-  <div class="flow"><ol class="flow__steps" style="--n:6"><li class="flow__step flow__step--human" data-reveal style="--i:0">
-  <strong>Meetings and documents</strong>
-  <span>Transcripts, chats, emails, files</span>
-</li><li class="flow__step flow__step--ai" data-reveal style="--i:1">
-  <strong>A reader per meeting</strong>
-  <span>Every point quotes its excerpts</span>
+  <div class="flow"><ol class="flow__steps" style="--n:7"><li class="flow__step flow__step--code" data-reveal style="--i:0">
+  <strong>Collection</strong>
+  <span>Recordings fetched without AI, emails, documents, my own additions</span>
+</li><li class="flow__step flow__step--code" data-reveal style="--i:1">
+  <strong>Is there work?</strong>
+  <span>Every 15 min by day, at 10 pm in the evening</span>
 </li><li class="flow__step flow__step--ai" data-reveal style="--i:2">
+  <strong>A reader per meeting</strong>
+  <span>Opus, every point quotes its excerpts</span>
+</li><li class="flow__step flow__step--ai" data-reveal style="--i:3">
   <strong>Routing</strong>
   <span>Twelve topics, with probabilities</span>
-</li><li class="flow__step flow__step--ai" data-reveal style="--i:3">
+</li><li class="flow__step flow__step--ai" data-reveal style="--i:4">
   <strong>Evening analysts</strong>
-  <span>One file per topic</span>
-</li><li class="flow__step flow__step--code" data-reveal style="--i:4">
-  <strong>Program</strong>
-  <span>Checks, applies, erases nothing</span>
-</li><li class="flow__step flow__step--human" data-reveal style="--i:5">
+  <span>One file per topic, then consistency</span>
+</li><li class="flow__step flow__step--ai" data-reveal style="--i:5">
+  <strong>What to do next</strong>
+  <span>Priorities, actions, meeting preparations, weekly status</span>
+</li><li class="flow__step flow__step--human" data-reveal style="--i:6">
   <strong>Cockpit</strong>
-  <span>Priorities, actions, preparations</span>
+  <span>I read, decide, add</span>
 </li></ol><p class="flow__legend"><span><i class="flow__dot flow__dot--ai"></i>Handled by AI</span><span><i class="flow__dot flow__dot--code"></i>Deterministic code</span><span><i class="flow__dot flow__dot--human"></i>Human decision</span></p></div>
-<div class="prose"><p>During the day, a task checks every fifteen minutes whether a meeting or a document has arrived. A program cuts the transcript into excerpts, an Opus reader extracts the facts, decisions, actions, questions and risks, the small decision model routes them to their topics, and a Sonnet agent writes what the meeting changes to what was already prepared. This result is provisional: it is shown in the cockpit under the items it affects, and never written into the topic files.</p><p>In the evening, a sorter classifies the new documents, then three analysts at a time update the topic files. A coordinator flags lines that are outdated or contradict another topic, and a second agent decides, with supporting quotes. Then come the summaries, the consistency check between summaries, the priorities, the steps, my concrete actions and their deliverables, and the preparation of the meetings of the next two working days. A failure only blocks the entry at fault: two attempts, then it is set aside and the chain goes on.</p></div>
+<div class="prose"><p>Meeting recordings are fetched and turned into PDFs by a program, without AI; emails and documents arrive the same way, and a file I add from the cockpit is taken within the minute. During the day, every fifteen minutes on working days, a task without AI checks whether a meeting has arrived. For each new one, in date order: a program cuts the transcript into excerpts, an Opus reader extracts the facts, decisions, actions, questions and risks, the people it learns go to the directory, and the small decision model routes the points to their topics.</p><p>Then a program lists what is still ahead in the prepared work: my actions and the meetings already prepared. The small model says which of them a point touches; only if one is touched does a Sonnet agent write what the meeting changes and what to do now. This result is provisional: it is shown in the cockpit under the items it affects, never written into the topic files, and I can ask from the cockpit for a preparation to be rewritten with it.</p><p>At 10 pm, new documents come first: a program inventories them, an agent sorts them, and only reference documents with a known date enter, to be read like meetings. Then the analysts, three at a time, each make one pass over all the day's meetings for their topic. The directory and the list of milestones and acronyms are updated. A coordinator flags lines outdated or contradicted by a more recent line of another topic; the analyst of that topic handles the remarks, under the same guardrails.</p><p>Then come the Sonnet summaries of the files that changed, the consistency check between summaries, the backlog of objectives whose first five are my priorities, their steps and who does what, my actions with their deliverables for the first three, the weekly status, and the preparation of the meetings of the next two working days, which happens even on a quiet evening. A meeting that fails twice is set aside; a failed step is named in the evening report and redone the next evening, and the chain goes on.</p></div>
 <ul class="minis"><li data-reveal style="--i:0"><h3>A program orchestrates, not an agent</h3><p>The order of the steps, the retries and the checks are plain code. No agent holds the whole picture in its context, and agents never call each other.</p></li><li data-reveal style="--i:1"><h3>A task is defined by what it is given</h3><p>An analyst does not receive its whole file: only the lines close to the new points, chosen by the small decision model and by shared words. On a test, 237 of the 238 lines actually touched were in the selection.</p></li><li data-reveal style="--i:0"><h3>One machine writes</h3><p>A file names the machine allowed to write the base; the others refuse. Writes are atomic, and a lock gives up a run after seventy minutes without a sign of life.</p></li><li data-reveal style="--i:1"><h3>Nothing is erased</h3><p>A line is withdrawn or merged, never deleted. Who said what and when is kept: a change of role is added with its date, never substituted.</p></li></ul>
 </section><section class="psec psec--chapter" id="method">
   <h2 class="psec__title">The method, not the model</h2>
